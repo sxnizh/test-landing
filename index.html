@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>PixlPark</title>
+  </head>
+  <body>
+    <header class="header header--mobile">
+      <div class="header__contacts">
+        <div class="container">
+          <a href="tel:719165568556" class="header__phone u-fade">+7 916 556-85-56</a>
+          <a href="mailto:Lookart@internet.ru" class="header__email u-fade"
+            >Lookart@internet.ru</a
+          >
+        </div>
+      </div>
+      <div class="header__menu">
+        <div class="container">
+          <img src="images/icons/logo.svg" alt="PixlPark" class="logo" />
+          <nav class="header__nav">
+            <ul>
+              <li class="header__nav-link u-fade"><a href="#">Пластификация</a></li>
+              <li class="header__nav-link u-fade"><a href="#">Холст</a></li>
+              <li class="header__nav-link u-fade"><a href="#">Фотобанк</a></li>
+              <li class="header__nav-link u-fade">
+                <a href="#">Доставка и оплата</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__wrapper-icons">
+            <button class="header__account u-fade" aria-label="Личный кабинет">
+              <img src="images/icons/header-icon-person.svg" alt="" />
+            </button>
+            <button class="header__cart u-fade" aria-label="Корзина">
+              <img src="images/icons/header-icon-cart.svg" alt="" />
+            </button>
+          </div>
+          <button class="header__menu-icon" aria-label="Открыть меню" type="button" aria-expanded="false">
+            <span class="header__menu-rect"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="welcome">
+        <div class="welcome__slider">
+          <div class="welcome__slider-img-wrapper">
+            <img
+              src="images/slider-arrows-1.jpg"
+              alt="Девушка с картиной"
+              class="welcome__slider-img"
+            />
+            <img
+              src="images/slider-arrows-2.jpg"
+              alt="Стена в стикерах"
+              class="welcome__slider-img"
+            />
+            <img
+              src="images/slider-arrows-3.jpg"
+              alt="Офис с людьми"
+              class="welcome__slider-img"
+            />
+          </div>
+          <button
+            class="welcome__arrow welcome__arrow--left"
+            type="button" aria-label="Предыдущий слайд"
+          ></button>
+          <button
+            class="welcome__arrow welcome__arrow--right"
+            type="button" aria-label="Следующий слайд"
+          ></button>
+
+          <div class="welcome__rect-wrapper">
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="welcome__content">
+            <div class="welcome__desc">
+              <h1 class="title welcome__title">изготовление<br />фотографий</h1>
+              <p class="welcome__subtitle">
+                Наполни свой дом уютом или сделай подарок своим близким
+              </p>
+              <a href="#" class="welcome__btn u-fade">Перейти в каталог</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="services">
+        <div class="container">
+          <h2 class="services__title">Услуги</h2>
+          <div class="services__wrapper">
+            <div class="services__card">
+              <img
+                src="images/services-card-1.jpg"
+                alt="Пластификация"
+                class="services__card-img"
+              />
+
+              <div class="services__card-desc">
+                <h3 class="services__card-title">Пластификация</h3>
+                <p class="services__card-price">от 2 650 р</p>
+                <a href="#" class="services__card-btn u-fade" aria-label="Подробнее о пластификации"></a>
+              </div>
+            </div>
+            <div class="services__card">
+              <img
+                src="images/services-card-2.jpg"
+                alt="Холст"
+                class="services__card-img"
+              />
+              <div class="services__card-desc">
+                <h3 class="services__card-title">Холст</h3>
+                <p class="services__card-price">от 2 650 р</p>
+                <a href="#" class="services__card-btn u-fade" aria-label="Подробнее о холсте"></a>
+              </div>
+            </div>
+            <div class="services__card">
+              <img
+                src="images/services-card-3.jpg"
+                alt="Фотобанк"
+                class="services__card-img"
+              />
+              <div class="services__card-desc">
+                <h3 class="services__card-title">Фотобанк</h3>
+                <p class="services__card-price">от 2 650 р</p>
+                <a href="#" class="services__card-btn u-fade" aria-label="Подробнее о фотобанке"></a>
+              </div>
+            </div>
+            <div class="services__card">
+              <img
+                src="images/services-card-4.jpg"
+                alt="Подарочный комплект"
+                class="services__card-img"
+              />
+              <div class="services__card-desc">
+                <h3 class="services__card-title">Подарочный комплект</h3>
+                <p class="services__card-price">от 2 650 р</p>
+                <a href="#" class="services__card-btn u-fade" aria-label="Подробнее о подарочном комплекте"></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__wrapper">
+          <img src="images/icons/logo-white.svg" alt="PixlPark" class="logo" />
+          <div class="footer__socials">
+            <a href="#" class="footer__socials-icon" aria-label="Instagram"
+              ><img src="images/icons/socials-icon-instagram.svg" alt=""
+            /></a>
+            <a href="#" class="footer__socials-icon" aria-label="ВКонтакте"
+              ><img src="images/icons/socials-icon-vk.svg" alt=""
+            /></a>
+            <a href="#" class="footer__socials-icon" aria-label="Twitter"
+              ><img src="images/icons/socials-icon-twitter.svg" alt=""
+            /></a>
+            <a href="#" class="footer__socials-icon" aria-label="Telegram"
+              ><img src="images/icons/socials-icon-tg.svg" alt=""
+            /></a>
+          </div>
+        </div>
+        <nav class="footer__nav footer__nav--1">
+          <ul>
+            <li class="footer__nav-link u-fade"><a href="#">О нас</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Контакты</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Новости</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Вопрос-ответ</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Доставка и оплата</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__nav footer__nav--2">
+          <ul>
+            <li class="footer__nav-link u-fade"><a href="#">Отзывы</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Примеры работ</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Наша продукция</a></li>
+            <li class="footer__nav-link u-fade"><a href="#">Фото для интерьера</a></li>
+            <li class="footer__nav-link u-fade">
+              <a href="#">Оформление фотографий</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="footer__apps-links">
+          <a href="#" class="footer__playmarket-btn footer__btn u-fade" aria-label="Скачать в Google Play"
+            ><img
+              src="images/footer-playmarket.png"
+              alt=""
+              class="footer__img-icon"
+          /></a>
+          <a href="#" class="footer__appstore-btn footer__btn u-fade" aria-label="Скачать в App Store"
+            ><img
+              src="images/footer-appstore.png"
+              alt=""
+              class="footer__img-icon"
+          /></a>
+        </div>
+        <div class="footer__info">
+          <p>ООО “Лукарт”</p>
+          <p>ИНН: 7717202311</p>
+          <p>КПП: 7712121466</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
